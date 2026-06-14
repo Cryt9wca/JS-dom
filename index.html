@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manhattan Cafe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="view.css">
+</head>
+<body>
+
+    <div id="cursor"></div>
+    <div id="cursorRing"></div>
+    <div id="typeDisplay"></div>
+
+    <nav>
+        <div class="logo">Manhattan Cafe</div>
+        <ul>
+            <li><a href="#" data-page="home">Главная</a></li>
+            <li><a href="#" data-page="menu">Меню</a></li>
+            <li><a href="#" data-page="about">О нас</a></li>
+        </ul>
+    </nav>
+
+    <!-- главная -->
+    <div class="page" id="page-home">
+        <canvas id="myCanvas"></canvas>
+        <div class="hero">
+            <h1>Manhattan Cafe</h1>
+            <p>Свежий кофе каждое утро</p>
+            <button id="btnMenu">Смотреть меню</button>
+        </div>
+    </div>
+
+    <!-- меню -->
+    <div class="page" id="page-menu">
+        <h2>Меню напитков</h2>
+        <div id="cardGrid">
+            <div class="card" data-idx="0">
+                <p class="icon">☕</p>
+                <h3>Эспрессо</h3>
+                <p>Крепкий и насыщенный</p>
+                <span>150 ₽</span>
+            </div>
+            <div class="card" data-idx="1">
+                <p class="icon">🥛</p>
+                <h3>Капучино</h3>
+                <p>Нежная молочная пена</p>
+                <span>220 ₽</span>
+            </div>
+            <div class="card" data-idx="2">
+                <p class="icon">🍦</p>
+                <h3>Латте</h3>
+                <p>Мягкий вкус</p>
+                <span>250 ₽</span>
+            </div>
+            <div class="card" data-idx="3">
+                <p class="icon">🍫</p>
+                <h3>Мокко</h3>
+                <p>Кофе с шоколадом</p>
+                <span>270 ₽</span>
+            </div>
+            <div class="card" data-idx="4">
+                <p class="icon">🌿</p>
+                <h3>Матча Латте</h3>
+                <p>Японский чай</p>
+                <span>280 ₽</span>
+            </div>
+            <div class="card" data-idx="5">
+                <p class="icon">🧊</p>
+                <h3>Айс Латте</h3>
+                <p>Холодный кофе</p>
+                <span>230 ₽</span>
+            </div>
+        </div>
+        <p id="menuStatus">стрелки ↑↓ выбор, Enter заказать</p>
+    </div>
+
+    <!-- о нас -->
+    <div class="page" id="page-about">
+        <h2>О нас</h2>
+        <p>Открылись в 2019 году. Обжариваем зёрна сами.</p>
+        <div id="statsBlock">
+            <div>
+                <span class="statNum" data-to="1500">0</span>
+                <p>чашек в день</p>
+            </div>
+            <div>
+                <span class="statNum" data-to="12">0</span>
+                <p>сортов кофе</p>
+            </div>
+            <div>
+                <span class="statNum" data-to="5">0</span>
+                <p>лет работы</p>
+            </div>
+        </div>
+    </div>
+
+    <p id="hint">← → навигация · пробел эффект</p>
+
+    <script src="anim.js"></script>
+</body>
+</html>
